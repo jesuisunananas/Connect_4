@@ -16,9 +16,9 @@ def run_game_loop(rows: int=6, cols: int=7, solve_board_json_path: str=None) -> 
         player_1 = game_board.check_win_for_given_board("x")
         player_2 = game_board.check_win_for_given_board("o")
         if player_1:
-            print(f"Player 1 has won!")
+            print(f"Player 1 with token x has won!")
         elif player_2:
-            print(f"Player 2 has won!")
+            print(f"Player 2 with token o has won!")
         else:
             print("Draw")
     
@@ -54,7 +54,7 @@ def run_game_loop(rows: int=6, cols: int=7, solve_board_json_path: str=None) -> 
                 print("Draw!")
                 break
             elif status:
-                print(f"{status} has won!")
+                print(f"{current_user.name} has won!")
                 break
                 
             active_user = int(not active_user)
